@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Banggus Tools",
+  "packageName": "com.banggus.apk",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification"
+  ]
 }
